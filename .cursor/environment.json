@@ -1,0 +1,5 @@
+{
+  "name": "Arm_Tech_Table (Arduino/AVR)",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh"
+}
